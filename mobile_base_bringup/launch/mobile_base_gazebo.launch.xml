@@ -2,13 +2,13 @@
 
         <!-- Paths -->
     <let    name="urdf_path"
-            value="$(find-pkg-share mobile_base_description)/urdf/my_robot.urdf.xacro"/>
+            value="$(find-pkg-share mobile_base_description)/urdf/mobile_base.urdf.xacro"/>
     
     <let    name="rviz_config_path"
         value="$(find-pkg-share mobile_base_description)/rviz/mobile_base_urdf.rviz"/>
     
     <let    name="gazebo_config_path"
-        value="$(find-pkg-share mobile_base_bringup)/config/mobile_base_gazebo_bridge.yaml"/>
+        value="$(find-pkg-share mobile_base_bringup)/gazebo/mobile_base_gazebo_bridge.yaml"/>
 
     <let    name="warehouse_world_path"
         value="$(find-pkg-share mobile_base_bringup)/worlds/warehouse_world.sdf"/>  
