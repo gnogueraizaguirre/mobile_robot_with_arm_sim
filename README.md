@@ -19,18 +19,23 @@ This simulation can be launched as either the full robot or the arm by itself.
 
 ## Pictures
 - Full Robot in RVIZ
+
 ![Full Robot RVIZ](images/Full_Robot_RVIZ.png)
 
 - Full Robot in Gazebo
+
 ![Robot In Gazebo](images/Robot_In_Gazebo.png)
 
 - Just the arm in RVIZ
+
 ![Arm Only RVIZ](images/Arm_only.png)
 
 - Camera feed from the robot
+
 ![Camera Feed](images/Camera_Feed.png)
 
 - Topic list for control
+
 ![Topic List](images/Topic_List.png)
 
 ## Repository Structure
